@@ -1,0 +1,9 @@
+<div class="form-group m-5">
+ <%= form_with model: article do |f| %>
+  <label class="form-check-label m-2"><%= f.label :title %></label>
+  <input class="form-control" <%= f.text_field :title %>>
+  <label class="form-check-label m-2"><%= f.label :content %></label>
+  <input class="form-control" <%= f.text_field :content %>>
+  <button class="btn-cards m-3"><%= f.submit %></button>
+<% end %>
+</div>
